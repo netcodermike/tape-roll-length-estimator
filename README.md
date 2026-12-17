@@ -19,3 +19,7 @@ Dimensions are in millimeters. The calculation divides the roll cross-sectional 
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `estimatedLayers`
+
+Estimates the number of winding layers, including fractional layers, to three decimal places. Input files can use UTF-8 with or without a byte order mark.
